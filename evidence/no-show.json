@@ -1,0 +1,6 @@
+{
+  "document": "cancellation report",
+  "event": "passenger was a no-show and did not board flight GA-402",
+  "reason": "passenger arrived after check-in closed, flight operated as scheduled",
+  "fare_paid_usd": 400
+}
