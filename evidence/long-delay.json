@@ -1,0 +1,6 @@
+{
+  "document": "disruption report",
+  "event": "flight GA-402 arrived 4 hours 30 minutes late",
+  "passenger_action": "passenger travelled and requested the delay refund",
+  "fare_paid_usd": 400
+}
