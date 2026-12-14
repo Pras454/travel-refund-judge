@@ -1,0 +1,6 @@
+{
+  "document": "cancellation report",
+  "event": "passenger voluntarily cancelled the Saver fare 10 days before departure",
+  "reason": "change of personal plans, flight operated as scheduled",
+  "fare_paid_usd": 400
+}
