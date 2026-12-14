@@ -1,0 +1,67 @@
+contract 0x0e9def805a93ABcf01b814691fAe80d4045Cd342
+total before 0
+create_case tx 0xab7d1e88774eb0d60168bf7d51a30a98d4314145549fa71e861c186de65bf978
+create_case tx 0x848c9807ce418cbc8a452cd47375ba5e67a5d210168bb4fa5a4e4df45ce1b79a
+create_case tx 0x115e9886b48d12307bd5a1190612509ec5443775ff4ab5f02e431e50e65cdbf2
+create_case tx 0xa1ad345f1e9bf469773f2afc7bb1856d3f47ab4420ca2d1c2e8c1749ca2392da
+create_case tx 0xdef8bf860490466f876a2c7896a59f5a4bfbe4c6e81e0ea02c3dbaeb5c1ae13f
+create_case tx 0x75c669c1146be44966be4cc2ad5553f6b945c00b34f973e20974882f82a0e93b
+add_evidence tx 0xe0de3e35a2ed6044f0eff8bbb4d084a105e614a862bf13da223ee12fa554485e
+add_evidence tx 0x958916a516c9b91130e237508c7dce39da71252c80a20da246aec66db3f9a5d4
+add_evidence tx 0x338233f76916520b44e56dfd00c4b759ca076ffaa55abcc0f052f6f7ec0cc714
+add_evidence tx 0xb0adea85ea60effba1189ab5a5f8dc7aad7e2e92a4cf04cf945f967af8e771ac
+resolve_case tx 0x041b10bb56a07efe4a3927e493ac0d76f3bbfce9941875e8bd449349cc252220
+case0 {
+  booking: 'Booking GA-402 Jakarta-Denpasar',
+  dispute_type: 'flight_cancelled',
+  evidence_url: 'https://pras454.github.io/travel-refund-judge/evidence/airline-cancelled.json',
+  rules_url: 'https://pras454.github.io/travel-refund-judge/evidence/fare-rules.json',
+  status: 'resolved',
+  verdict: 'refund_full'
+}
+resolve_case tx 0x4568034d7bed95fad31508ceefb0dc720271d4134bad69e2607b1b9bf19c886b
+case1 {
+  booking: 'Booking GA-402 Jakarta-Denpasar',
+  dispute_type: 'flight_delay',
+  evidence_url: 'https://pras454.github.io/travel-refund-judge/evidence/long-delay.json',
+  rules_url: 'https://pras454.github.io/travel-refund-judge/evidence/fare-rules.json',
+  status: 'resolved',
+  verdict: 'refund_partial'
+}
+resolve_case tx 0x5994f67e403cab3d2cb73bb7c2f627fed382b988b62d9c4c2b1705a01637619e
+case2 {
+  booking: 'Booking GA-402 Jakarta-Denpasar',
+  dispute_type: 'voluntary_cancellation',
+  evidence_url: 'https://pras454.github.io/travel-refund-judge/evidence/voluntary-early.json',
+  rules_url: 'https://pras454.github.io/travel-refund-judge/evidence/fare-rules.json',
+  status: 'resolved',
+  verdict: 'credit_only'
+}
+resolve_case tx 0x29621617608de61e065175a9b178f44c45d6e9b296259d5db0216b2f6ae91d4e
+case3 {
+  booking: 'Booking GA-402 Jakarta-Denpasar',
+  dispute_type: 'voluntary_cancellation',
+  evidence_url: 'https://pras454.github.io/travel-refund-judge/evidence/no-show.json',
+  rules_url: 'https://pras454.github.io/travel-refund-judge/evidence/fare-rules.json',
+  status: 'resolved',
+  verdict: 'no_refund'
+}
+resolve_case tx 0x7eb72bb6d7413549280340e489006cbb79eaefb944c79340feb7d2cb03a013e1
+case4 {
+  booking: 'Booking GA-402 Jakarta-Denpasar',
+  dispute_type: 'flight_cancelled',
+  evidence_url: '',
+  rules_url: 'https://pras454.github.io/travel-refund-judge/evidence/fare-rules.json',
+  status: 'resolved',
+  verdict: 'inconclusive'
+}
+cancel_case tx 0xea27face9ba03e34983af7b3602afeecfbfe200c6684528b81f75fe3d9c4787d
+case5 {
+  booking: 'Booking GA-402 Jakarta-Denpasar',
+  dispute_type: 'baggage_loss',
+  evidence_url: '',
+  rules_url: 'https://pras454.github.io/travel-refund-judge/evidence/fare-rules.json',
+  status: 'cancelled',
+  verdict: ''
+}
+total after 6
