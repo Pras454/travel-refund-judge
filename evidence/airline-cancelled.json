@@ -1,0 +1,6 @@
+{
+  "document": "disruption report",
+  "event": "airline cancelled flight GA-402 on the departure day due to aircraft maintenance",
+  "passenger_action": "passenger did not travel and requested a refund",
+  "fare_paid_usd": 400
+}
