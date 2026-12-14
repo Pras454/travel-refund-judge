@@ -1,0 +1,16 @@
+{
+  "author": "",
+  "dependencies": {
+    "genlayer-js": "^2.2.0"
+  },
+  "description": "TravelRefundJudge: GenLayer Studionet Intelligent Contract",
+  "keywords": [],
+  "license": "ISC",
+  "main": "index.js",
+  "name": "travel-refund-judge",
+  "scripts": {
+    "deploy": "node deploy.mjs",
+    "test": "node test.mjs"
+  },
+  "version": "1.0.0"
+}
